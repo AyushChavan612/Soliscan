@@ -1,0 +1,4 @@
+slither-analyzer
+google-generativeai
+python-dotenv
+solc-select
